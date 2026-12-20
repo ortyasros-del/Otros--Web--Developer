@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Ortros Web Developer services and introductory starting prices."
+    />
+    <title>Services &amp; Pricing | Ortros Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="header">
+        <a class="brand" href="index.html#home" aria-label="Ortros home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+          <span>Ortros</span>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html#home" data-i18n="navHome">Home</a>
+          <a class="active" href="services.html" data-i18n="navServices">Services</a>
+          <a href="index.html#work" data-i18n="navWork">Work</a>
+          <a href="index.html#contact" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <label class="language-picker">
+            <span class="sr-only" data-i18n="languageLabel">Language</span>
+            <select id="language-select" aria-label="Language">
+              <option value="en">English</option>
+              <option value="es">Español</option>
+              <option value="zh">中文</option>
+              <option value="pt">Português</option>
+            </select>
+          </label>
+          <a class="header-cta" href="mailto:ortyasros@gmail.com" data-i18n="letsTalk">Let's talk</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="services pricing-page">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> <span data-i18n="navServices">Services</span></p>
+              <h1 class="pricing-title" data-i18n="startingPrices">Starting prices.</h1>
+            </div>
+          </div>
+          <div class="pricing-wrap">
+            <table class="pricing-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="service">Service</th>
+                  <th scope="col" data-i18n="startingPrice">Starting price</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row" data-i18n="onePage">One-page website</th><td>$199</td></tr>
+                <tr><th scope="row" data-i18n="smallBusiness">Small business website</th><td>$399</td></tr>
+                <tr><th scope="row" data-i18n="professionalPortfolio">Professional portfolio</th><td>$249</td></tr>
+                <tr><th scope="row" data-i18n="restaurant">Restaurant website</th><td>$399</td></tr>
+                <tr><th scope="row" data-i18n="beautySalon">Beauty salon website</th><td>$399</td></tr>
+                <tr><th scope="row" data-i18n="chatbot">Basic AI chatbot integration</th><td>$250+</td></tr>
+                <tr><th scope="row" data-i18n="maintenance">Monthly maintenance</th><td>$49/month</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="pricing-note" data-i18n="pricingNote">
+            These are introductory prices. Complex features, booking systems,
+            payment processing, and third-party subscriptions should be quoted
+            separately.
+          </p>
+        </section>
+        <section class="contact">
+          <p data-i18n="projectInMind">Have a project in mind?</p>
+          <a href="mailto:ortyasros@gmail.com">ortyasros@gmail.com ↗</a>
+        </section>
+      </main>
+    </div>
+    <script src="translations.js"></script>
+  </body>
+</html>
