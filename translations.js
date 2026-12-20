@@ -134,13 +134,40 @@ function applyLanguage(language) {
   const strings = translations[selected];
 
   document.documentElement.lang = selected;
-  document.title = selected === "es"
-    ? "Ortros Desarrollador Web"
-    : selected === "zh"
-      ? "Ortros 网页开发"
-      : selected === "pt"
-        ? "Ortros Desenvolvedor Web"
-        : "Ortros Web Developer";
+  const page = window.location.pathname.split("/").pop();
+  if (page === "work.html") {
+    document.title = selected === "es"
+      ? "Trabajos | Ortros Desarrollador Web"
+      : selected === "zh"
+        ? "作品 | Ortros 网页开发"
+        : selected === "pt"
+          ? "Projetos | Ortros Desenvolvedor Web"
+          : "Work | Ortros Web Developer";
+  } else if (page === "contact.html") {
+    document.title = selected === "es"
+      ? "Contacto | Ortros Desarrollador Web"
+      : selected === "zh"
+        ? "联系 | Ortros 网页开发"
+        : selected === "pt"
+          ? "Contato | Ortros Desenvolvedor Web"
+          : "Contact | Ortros Web Developer";
+  } else if (page === "services.html") {
+    document.title = selected === "es"
+      ? "Servicios y Precios | Ortros Desarrollador Web"
+      : selected === "zh"
+        ? "服务与价格 | Ortros 网页开发"
+        : selected === "pt"
+          ? "Serviços e Preços | Ortros Desenvolvedor Web"
+          : "Services & Pricing | Ortros Web Developer";
+  } else {
+    document.title = selected === "es"
+      ? "Ortros Desarrollador Web"
+      : selected === "zh"
+        ? "Ortros 网页开发"
+        : selected === "pt"
+          ? "Ortros Desenvolvedor Web"
+          : "Ortros Web Developer";
+  }
   document.querySelectorAll("[data-i18n]").forEach((element) => {
     const key = element.dataset.i18n;
     if (strings[key]) element.textContent = strings[key];

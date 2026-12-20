@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Ortros Web Developer about your next website." />
+    <title>Contact | Ortros Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="header">
+        <a class="brand" href="index.html" aria-label="Ortros home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+          <span>Ortros</span>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <a href="work.html" data-i18n="navWork">Work</a>
+          <a href="services.html" data-i18n="navServices">Services</a>
+          <a class="active" href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <label class="language-picker">
+            <span class="sr-only" data-i18n="languageLabel">Language</span>
+            <select id="language-select" aria-label="Language">
+              <option value="en">English</option>
+              <option value="es">Español</option>
+              <option value="zh">中文</option>
+              <option value="pt">Português</option>
+            </select>
+          </label>
+          <a class="header-cta" href="mailto:ortyasros@gmail.com" data-i18n="letsTalk">Let's talk</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="contact-page">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> <span>Get in touch</span></p>
+              <h1 class="pricing-title">Let's talk.</h1>
+            </div>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-copy">
+              <p>Tell us about your project, timeline, and goals. Your email app will open with the details ready to send.</p>
+              <a class="contact-email" href="mailto:ortyasros@gmail.com">ortyasros@gmail.com ↗</a>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+              <label>
+                Name
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label>
+                Project details
+                <textarea name="message" required></textarea>
+              </label>
+              <button class="button button-primary" type="submit">
+                Send email
+                <span aria-hidden="true">↗</span>
+              </button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="translations.js"></script>
+    <script>
+      document.getElementById("contact-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const form = new FormData(event.currentTarget);
+        const name = String(form.get("name")).trim();
+        const email = String(form.get("email")).trim();
+        const message = String(form.get("message")).trim();
+        const subject = encodeURIComponent(`Website inquiry from ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nProject details:\n${message}`);
+        window.location.href = `mailto:ortyasros@gmail.com?subject=${subject}&body=${body}`;
+      });
+    </script>
+  </body>
+</html>

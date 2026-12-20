@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Selected creative digital work by Ortros Web Developer."
+    />
+    <title>Work | Ortros Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="header">
+        <a class="brand" href="index.html" aria-label="Ortros home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+          <span>Ortros</span>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <a class="active" href="work.html" data-i18n="navWork">Work</a>
+          <a href="services.html" data-i18n="navServices">Services</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <label class="language-picker">
+            <span class="sr-only" data-i18n="languageLabel">Language</span>
+            <select id="language-select" aria-label="Language">
+              <option value="en">English</option>
+              <option value="es">Español</option>
+              <option value="zh">中文</option>
+              <option value="pt">Português</option>
+            </select>
+          </label>
+          <a class="header-cta" href="contact.html" data-i18n="letsTalk">Let's talk</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="work-section" id="work">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> <span data-i18n="selectedWork">Selected work</span></p>
+              <h1 class="pricing-title">Explore our work</h1>
+            </div>
+          </div>
+
+          <div class="work-grid">
+            <article class="project-card">
+              <div class="project-video">
+                <video controls preload="metadata" playsinline>
+                  <source src="videos/Creative_Pixel_Intel_Sustainability.mp4" type="video/mp4" />
+                  Your browser does not support embedded video.
+                </video>
+              </div>
+              <div class="project-meta">
+                <h3>Intel Sustainability</h3>
+                <p>Creative campaign</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-video">
+                <video controls preload="metadata" playsinline>
+                  <source src="videos/Creative_Pixel_Loreal_Routine_Builder.mp4" type="video/mp4" />
+                  Your browser does not support embedded video.
+                </video>
+              </div>
+              <div class="project-meta">
+                <h3>L'Oréal Routine Builder</h3>
+                <p>Interactive brand experience</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-video">
+                <video controls preload="metadata" playsinline>
+                  <source src="videos/Creative_Pixel_Water_Delivery_Heroes.mp4" type="video/mp4" />
+                  Your browser does not support embedded video.
+                </video>
+              </div>
+              <div class="project-meta">
+                <h3>Water Delivery Heroes</h3>
+                <p>Brand storytelling</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact">
+          <p data-i18n="projectInMind">Have a project in mind?</p>
+          <a href="contact.html">ortyasros@gmail.com ↗</a>
+        </section>
+      </main>
+    </div>
+    <script src="translations.js"></script>
+  </body>
+</html>
