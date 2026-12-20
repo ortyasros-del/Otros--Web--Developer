@@ -307,6 +307,21 @@ h1 em {
   box-shadow: 0 28px 70px rgba(91, 40, 112, 0.16);
   transform: rotate(5deg);
   backdrop-filter: blur(10px);
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 220ms ease, box-shadow 220ms ease;
+  will-change: transform;
+}
+
+.art-card:hover,
+.art-card:focus-visible,
+.art-card.is-previewing {
+  box-shadow: 0 34px 82px rgba(91, 40, 112, 0.24);
+}
+
+.art-card:focus-visible {
+  outline: 3px solid rgba(125, 43, 212, 0.35);
+  outline-offset: 8px;
 }
 
 .art-window {
@@ -343,6 +358,12 @@ h1 em {
 .window-spark {
   font-size: 24px;
   color: #ffc0de;
+  transform-origin: center;
+  transition: transform 500ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+.art-card.is-previewing .window-spark {
+  transform: rotate(360deg) scale(1.35);
 }
 
 .window-content p {
