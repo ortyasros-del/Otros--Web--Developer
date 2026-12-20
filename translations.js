@@ -221,44 +221,44 @@ function applyLanguage(language) {
   const page = window.location.pathname.split("/").pop();
   if (page === "motion.html") {
     document.title = selected === "es"
-      ? "Estilos de movimiento | Ortros Desarrollador Web"
+      ? "Estilos de movimiento | Ortros Creative Studio"
       : selected === "zh"
-        ? "动效样式 | Ortros 网页开发"
+        ? "动效样式 | Ortros Creative Studio"
         : selected === "pt"
-          ? "Estilos de movimento | Ortros Desenvolvedor Web"
-          : "Motion styles | Ortros Web Developer";
+          ? "Estilos de movimento | Ortros Creative Studio"
+          : "Motion styles | Ortros Creative Studio";
   } else if (page === "work.html") {
     document.title = selected === "es"
-      ? "Trabajos | Ortros Desarrollador Web"
+      ? "Trabajos | Ortros Creative Studio"
       : selected === "zh"
-        ? "作品 | Ortros 网页开发"
+        ? "作品 | Ortros Creative Studio"
         : selected === "pt"
-          ? "Projetos | Ortros Desenvolvedor Web"
-          : "Work | Ortros Web Developer";
+          ? "Projetos | Ortros Creative Studio"
+          : "Work | Ortros Creative Studio";
   } else if (page === "contact.html") {
     document.title = selected === "es"
-      ? "Contacto | Ortros Desarrollador Web"
+      ? "Contacto | Ortros Creative Studio"
       : selected === "zh"
-        ? "联系 | Ortros 网页开发"
+        ? "联系 | Ortros Creative Studio"
         : selected === "pt"
-          ? "Contato | Ortros Desenvolvedor Web"
-          : "Contact | Ortros Web Developer";
+          ? "Contato | Ortros Creative Studio"
+          : "Contact | Ortros Creative Studio";
   } else if (page === "services.html") {
     document.title = selected === "es"
-      ? "Servicios y Precios | Ortros Desarrollador Web"
+      ? "Servicios y Precios | Ortros Creative Studio"
       : selected === "zh"
-        ? "服务与价格 | Ortros 网页开发"
+        ? "服务与价格 | Ortros Creative Studio"
         : selected === "pt"
-          ? "Serviços e Preços | Ortros Desenvolvedor Web"
-          : "Services & Pricing | Ortros Web Developer";
+          ? "Serviços e Preços | Ortros Creative Studio"
+          : "Services & Pricing | Ortros Creative Studio";
   } else {
     document.title = selected === "es"
-      ? "Ortros Desarrollador Web"
+      ? "Ortros Creative Studio"
       : selected === "zh"
-        ? "Ortros 网页开发"
+        ? "Ortros Creative Studio"
         : selected === "pt"
-          ? "Ortros Desenvolvedor Web"
-          : "Ortros Web Developer";
+          ? "Ortros Creative Studio"
+          : "Ortros Creative Studio";
   }
   document.querySelectorAll("[data-i18n]").forEach((element) => {
     const key = element.dataset.i18n;

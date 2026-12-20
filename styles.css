@@ -50,9 +50,14 @@ a {
   gap: 11px;
   width: fit-content;
   font-family: "Syne", sans-serif;
-  font-size: 21px;
+  font-size: 17px;
   font-weight: 800;
   letter-spacing: -0.04em;
+}
+
+.brand-name {
+  max-width: 150px;
+  line-height: 1.05;
 }
 
 .brand-mark {
@@ -1255,8 +1260,31 @@ h1 em {
     padding: 10px 14px;
   }
 
+  .brand-name {
+    max-width: 132px;
+    font-size: 15px;
+  }
+
   h1 {
     font-size: 48px;
+  }
+
+  @media (max-width: 360px) {
+    .header {
+      grid-template-columns: 1fr;
+    }
+
+    .header-actions {
+      grid-column: 1;
+      grid-row: 2;
+      justify-self: start;
+    }
+
+    .nav {
+      grid-column: 1;
+      grid-row: 3;
+      justify-content: flex-start;
+    }
   }
 
   .hero-description {
