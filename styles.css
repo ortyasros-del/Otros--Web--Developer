@@ -284,16 +284,57 @@ h1 em {
   border-radius: 50%;
 }
 
+.orbit::after {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #9e50df;
+  box-shadow: 0 0 14px rgba(158, 80, 223, 0.5);
+  content: "";
+}
+
 .orbit-one {
   width: 600px;
   height: 600px;
+  animation: orbit-spin 24s linear infinite;
+}
+
+.orbit-one::after {
+  top: 76px;
+  left: 76px;
 }
 
 .orbit-two {
   width: 450px;
   height: 450px;
   border-style: dashed;
-  transform: rotate(28deg);
+  animation: orbit-spin-offset 18s linear infinite reverse;
+}
+
+.orbit-two::after {
+  top: 35px;
+  right: 88px;
+  width: 7px;
+  height: 7px;
+  background: #e58bbd;
+  box-shadow: 0 0 12px rgba(229, 139, 189, 0.6);
+}
+
+@keyframes orbit-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-spin-offset {
+  from {
+    transform: rotate(28deg);
+  }
+
+  to {
+    transform: rotate(388deg);
+  }
 }
 
 .art-card {
@@ -1462,6 +1503,10 @@ h1 em {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .orbit {
+    animation: none;
+  }
+
   .motion-gallery-inner {
     transition-duration: 1ms;
   }
