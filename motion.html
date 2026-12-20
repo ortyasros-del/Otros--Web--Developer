@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore interactive motion styles and practical examples." />
+    <title>Motion styles | Ortros Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="header">
+        <a class="brand" href="index.html" aria-label="Ortros home">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+          <span>Ortros</span>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <a href="work.html" data-i18n="navWork">Work</a>
+          <a href="services.html" data-i18n="navServices">Services</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <label class="language-picker">
+            <span class="sr-only" data-i18n="languageLabel">Language</span>
+            <select id="language-select" aria-label="Language">
+              <option value="en">English</option>
+              <option value="es">Español</option>
+              <option value="zh">中文</option>
+              <option value="pt">Português</option>
+            </select>
+          </label>
+          <a class="header-cta" href="contact.html" data-i18n="letsTalk">Let's talk</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="motion-gallery-page">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> <span data-i18n="motionCardKicker">Motion design</span></p>
+              <h1 class="pricing-title" data-i18n="motionPageTitle">Motion styles.</h1>
+            </div>
+          </div>
+          <p class="motion-gallery-intro" data-i18n="motionPageDescription">
+            Explore six ways to bring interfaces to life. Flip each card to see a practical example.
+          </p>
+
+          <div class="motion-gallery-grid">
+            <article class="motion-gallery-card" data-demo-duration="3000">
+              <div class="motion-gallery-inner">
+                <section class="motion-gallery-face motion-gallery-front" aria-hidden="false">
+                  <p class="motion-gallery-number">01 / 06</p>
+                  <h2 data-i18n="motionFlip">Flip</h2>
+                  <button class="motion-gallery-flip" type="button" aria-expanded="false" aria-controls="example-flip" data-i18n="motionCardOpen">Flip to see example</button>
+                </section>
+                <section class="motion-gallery-face motion-gallery-back" id="example-flip" aria-hidden="true" inert>
+                  <div class="motion-info">
+                    <p class="motion-kicker" data-i18n="motionExampleLabel">In practice</p>
+                    <h2 data-i18n="motionFlip">Flip</h2>
+                    <div class="motion-demo motion-demo-flip" aria-hidden="true">
+                      <div class="motion-demo-flip-card">
+                        <span class="motion-demo-flip-front">PROJECT</span>
+                        <span class="motion-demo-flip-back">DETAILS</span>
+                      </div>
+                    </div>
+                    <p class="motion-gallery-example" data-i18n="motionFlipExample">Turn a project card to reveal its title and details.</p>
+                    <button class="motion-toggle motion-toggle-back" type="button" aria-expanded="false" aria-controls="example-flip" data-i18n="backToMotionStyles">Back to styles ↻</button>
+                  </div>
+                </section>
+              </div>
+            </article>
+
+            <article class="motion-gallery-card" data-demo-duration="2800">
+              <div class="motion-gallery-inner">
+                <section class="motion-gallery-face motion-gallery-front" aria-hidden="false">
+                  <p class="motion-gallery-number">02 / 06</p>
+                  <h2 data-i18n="motionSlide">Slide</h2>
+                  <button class="motion-gallery-flip" type="button" aria-expanded="false" aria-controls="example-slide" data-i18n="motionCardOpen">Flip to see example</button>
+                </section>
+                <section class="motion-gallery-face motion-gallery-back" id="example-slide" aria-hidden="true" inert>
+                  <div class="motion-info">
+                    <p class="motion-kicker" data-i18n="motionExampleLabel">In practice</p>
+                    <h2 data-i18n="motionSlide">Slide</h2>
+                    <div class="motion-demo motion-demo-slide" aria-hidden="true">
+                      <span class="motion-demo-label">NEW</span>
+                      <div class="motion-demo-object">PRODUCT</div>
+                    </div>
+                    <p class="motion-gallery-example" data-i18n="motionSlideExample">Bring a product panel in from the side.</p>
+                    <button class="motion-toggle motion-toggle-back" type="button" aria-expanded="false" aria-controls="example-slide" data-i18n="backToMotionStyles">Back to styles ↻</button>
+                  </div>
+                </section>
+              </div>
+            </article>
+
+            <article class="motion-gallery-card" data-demo-duration="3000">
+              <div class="motion-gallery-inner">
+                <section class="motion-gallery-face motion-gallery-front" aria-hidden="false">
+                  <p class="motion-gallery-number">03 / 06</p>
+                  <h2 data-i18n="motionSpiral">Spiral</h2>
+                  <button class="motion-gallery-flip" type="button" aria-expanded="false" aria-controls="example-spiral" data-i18n="motionCardOpen">Flip to see example</button>
+                </section>
+                <section class="motion-gallery-face motion-gallery-back" id="example-spiral" aria-hidden="true" inert>
+                  <div class="motion-info">
+                    <p class="motion-kicker" data-i18n="motionExampleLabel">In practice</p>
+                    <h2 data-i18n="motionSpiral">Spiral</h2>
+                    <div class="motion-demo motion-demo-spiral" aria-hidden="true">
+                      <div class="motion-demo-object">✦</div>
+                    </div>
+                    <p class="motion-gallery-example" data-i18n="motionSpiralExample">Spin a feature badge into place as it grows.</p>
+                    <button class="motion-toggle motion-toggle-back" type="button" aria-expanded="false" aria-controls="example-spiral" data-i18n="backToMotionStyles">Back to styles ↻</button>
+                  </div>
+                </section>
+              </div>
+            </article>
+
+            <article class="motion-gallery-card" data-demo-duration="2600">
+              <div class="motion-gallery-inner">
+                <section class="motion-gallery-face motion-gallery-front" aria-hidden="false">
+                  <p class="motion-gallery-number">04 / 06</p>
+                  <h2 data-i18n="motionFade">Fade</h2>
+                  <button class="motion-gallery-flip" type="button" aria-expanded="false" aria-controls="example-fade" data-i18n="motionCardOpen">Flip to see example</button>
+                </section>
+                <section class="motion-gallery-face motion-gallery-back" id="example-fade" aria-hidden="true" inert>
+                  <div class="motion-info">
+                    <p class="motion-kicker" data-i18n="motionExampleLabel">In practice</p>
+                    <h2 data-i18n="motionFade">Fade</h2>
+                    <div class="motion-demo motion-demo-fade" aria-hidden="true">
+                      <div class="motion-demo-object">GALLERY</div>
+                    </div>
+                    <p class="motion-gallery-example" data-i18n="motionFadeExample">Fade a gallery image in as it loads.</p>
+                    <button class="motion-toggle motion-toggle-back" type="button" aria-expanded="false" aria-controls="example-fade" data-i18n="backToMotionStyles">Back to styles ↻</button>
+                  </div>
+                </section>
+              </div>
+            </article>
+
+            <article class="motion-gallery-card" data-demo-duration="3000">
+              <div class="motion-gallery-inner">
+                <section class="motion-gallery-face motion-gallery-front" aria-hidden="false">
+                  <p class="motion-gallery-number">05 / 06</p>
+                  <h2 data-i18n="motionReveal">Reveal</h2>
+                  <button class="motion-gallery-flip" type="button" aria-expanded="false" aria-controls="example-reveal" data-i18n="motionCardOpen">Flip to see example</button>
+                </section>
+                <section class="motion-gallery-face motion-gallery-back" id="example-reveal" aria-hidden="true" inert>
+                  <div class="motion-info">
+                    <p class="motion-kicker" data-i18n="motionExampleLabel">In practice</p>
+                    <h2 data-i18n="motionReveal">Reveal</h2>
+                    <div class="motion-demo motion-demo-reveal" aria-hidden="true">
+                      <div class="motion-demo-object">NEW COLLECTION</div>
+                      <span class="motion-demo-curtain"></span>
+                    </div>
+                    <p class="motion-gallery-example" data-i18n="motionRevealExample">Wipe across a banner to uncover its message.</p>
+                    <button class="motion-toggle motion-toggle-back" type="button" aria-expanded="false" aria-controls="example-reveal" data-i18n="backToMotionStyles">Back to styles ↻</button>
+                  </div>
+                </section>
+              </div>
+            </article>
+
+            <article class="motion-gallery-card" data-demo-duration="2400">
+              <div class="motion-gallery-inner">
+                <section class="motion-gallery-face motion-gallery-front" aria-hidden="false">
+                  <p class="motion-gallery-number">06 / 06</p>
+                  <h2 data-i18n="motionParallax">Parallax</h2>
+                  <button class="motion-gallery-flip" type="button" aria-expanded="false" aria-controls="example-parallax" data-i18n="motionCardOpen">Flip to see example</button>
+                </section>
+                <section class="motion-gallery-face motion-gallery-back" id="example-parallax" aria-hidden="true" inert>
+                  <div class="motion-info">
+                    <p class="motion-kicker" data-i18n="motionExampleLabel">In practice</p>
+                    <h2 data-i18n="motionParallax">Parallax</h2>
+                    <div class="motion-demo motion-demo-parallax" aria-hidden="true">
+                      <span class="motion-parallax-layer motion-parallax-back"></span>
+                      <span class="motion-parallax-layer motion-parallax-mid"></span>
+                      <span class="motion-parallax-layer motion-parallax-front"></span>
+                    </div>
+                    <p class="motion-gallery-example" data-i18n="motionParallaxExample">Move background art more slowly than foreground text.</p>
+                    <button class="motion-toggle motion-toggle-back" type="button" aria-expanded="false" aria-controls="example-parallax" data-i18n="backToMotionStyles">Back to styles ↻</button>
+                  </div>
+                </section>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="translations.js"></script>
+    <script>
+      const demoTimers = new WeakMap();
+
+      function setCardFlipped(card, isFlipped) {
+        const timer = demoTimers.get(card);
+        if (timer) window.clearTimeout(timer);
+
+        card.classList.toggle("is-flipped", isFlipped);
+        card.querySelectorAll(".motion-gallery-face").forEach((face) => {
+          const isBack = face.classList.contains("motion-gallery-back");
+          face.setAttribute("aria-hidden", String(isBack !== isFlipped));
+          face.inert = isBack !== isFlipped;
+        });
+        card.querySelectorAll("button").forEach((button) => {
+          button.setAttribute("aria-expanded", String(isFlipped));
+        });
+
+        const focusTarget = card.querySelector(
+          isFlipped ? ".motion-gallery-back button" : ".motion-gallery-front button"
+        );
+        focusTarget.focus({ preventScroll: true });
+
+        if (isFlipped) {
+          const animationDuration = Number(card.dataset.demoDuration);
+          const flipDuration = 700;
+          demoTimers.set(card, window.setTimeout(
+            () => setCardFlipped(card, false),
+            animationDuration + flipDuration
+          ));
+        }
+      }
+
+      document.querySelectorAll(".motion-gallery-card").forEach((card) => {
+        card.querySelectorAll("button").forEach((button) => {
+          button.addEventListener("click", () => {
+            setCardFlipped(card, !card.classList.contains("is-flipped"));
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

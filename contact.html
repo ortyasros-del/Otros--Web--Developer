@@ -60,7 +60,16 @@
               <a class="contact-email" href="mailto:ortyasros@gmail.com">ortyasros@gmail.com ↗</a>
             </div>
 
-            <form class="contact-form" id="contact-form">
+            <form
+              class="contact-form"
+              id="contact-form"
+              action="https://formsubmit.co/ortyasros@gmail.com"
+              method="post"
+            >
+              <input type="hidden" name="_subject" value="New Ortros website inquiry" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" id="form-next" name="_next" value="contact.html?sent=1" />
               <label>
                 Name
                 <input type="text" name="name" autocomplete="name" required />
@@ -77,6 +86,7 @@
                 Send email
                 <span aria-hidden="true">↗</span>
               </button>
+              <p id="form-status" role="status" aria-live="polite"></p>
             </form>
           </div>
         </section>
@@ -84,16 +94,12 @@
     </div>
     <script src="translations.js"></script>
     <script>
-      document.getElementById("contact-form").addEventListener("submit", (event) => {
-        event.preventDefault();
-        const form = new FormData(event.currentTarget);
-        const name = String(form.get("name")).trim();
-        const email = String(form.get("email")).trim();
-        const message = String(form.get("message")).trim();
-        const subject = encodeURIComponent(`Website inquiry from ${name}`);
-        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nProject details:\n${message}`);
-        window.location.href = `mailto:ortyasros@gmail.com?subject=${subject}&body=${body}`;
-      });
+      document.getElementById("form-next").value =
+        `${window.location.origin}${window.location.pathname}?sent=1`;
+      if (new URLSearchParams(window.location.search).get("sent") === "1") {
+        document.getElementById("form-status").textContent =
+          "Thank you. Your email has been sent.";
+      }
     </script>
   </body>
 </html>
